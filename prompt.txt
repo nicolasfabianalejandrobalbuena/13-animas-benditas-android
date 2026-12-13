@@ -1,0 +1,66 @@
+Actúa como un desarrollador experto en Android nativo. Crea desde cero un proyecto completo y listo para compilar (en lenguaje Kotlin, usando Jetpack Compose o XML estable, con minSdk 24 y targetSdk 35) para una aplicación llamada "13 Ánimas Benditas".
+
+Genera todos los archivos necesarios del proyecto Android y configura compilación automática de la APK.
+
+## Texto exacto de la oración y guía
+
+ORACIÓN A LAS 13 ÁNIMAS BENDITAS PARA PETICIONES IMPOSIBLES
+
+Oh, mis 13 almas benditas,
+Sabidas y entendidas,
+A vosotras vengo a rogar.
+Por el amor de Dios,
+Que atendáis mi petición.
+
+Mis 13 Almas Benditas,
+Sabidas y entendidas,
+A vosotras os pido,
+Por la sangre que derramó,
+El Sagrado Cuerpo de Jesús
+Que oigas mis peticiones y ores por mí.
+
+Mi Señor Jesucristo,
+Protégeme con tus brazos.
+Guárdame en tu corazón.
+Que me protejan tus ojos.
+
+Oh, Dios de bondad,
+Vos, que sois mi abogado,
+En la vida y en la muerte,
+Os ruego que atendáis mi súplica.
+Y me libres de mis males.
+Y me dé suerte en la vida.
+Ocultadme de mis enemigos.
+Que, teniendo ojos, no me vean.
+Y que cuando me presenten,
+Pierdan las fuerzas.
+Y las ganas de causar mal.
+
+Mis 13 Almas Benditas,
+Sabidas y entendidas,
+Os traigo esta solicitud.
+Esto que resulta imposible para mí.
+Pues sé que vosotras podéis lograrla.
+Por el amor de Dios,
+Orad y alcanzad esta gracia para mí:
+Sanación total a mi primo Agustín y sus familias, abrir sus caminos y el mío en general con mucha fe.
+Y yo decir (Nicolás),
+Vuestra fiel devota,
+Divulgaré esta oración.
+Para que recen por nosotras cientos de personas
+Y podáis llegar al cielo.
+Así sea. Así será.
+
+INDICACIONES DEL REZO:
+- Rezar 13 Padrenuestros y 13 Avemarías durante 13 días consecutivos.
+- Para ayudar a las ánimas benditas, se puede encender una vela blanca para darles luz.
+- Una vez conseguida la petición, se publica una nota de agradecimiento y se propaga la oración a quien más la necesite.
+
+## Requisitos
+
+- Usa el archivo `app/src/main/res/raw/oracion_13_animas.mp3` cuando esté incluido en los recursos. Si no está disponible, reproduce la oración completa mediante TextToSpeech en español sin bloquear la compilación ni provocar cierres.
+- Incluye controles de reproducir/pausar y detener, progreso/tiempo, y libera el audio de forma segura durante el ciclo de vida.
+- Registra los 13 días con almacenamiento interno persistente y escritura inmediata. Incluye confirmación al reiniciar el conteo.
+- Crea un ícono adaptativo de vela con fondo azul noche o bordó, llama blanca y resplandor dorado.
+- La app debe funcionar sin conexión y no solicitar permisos de internet innecesarios.
+- Usa Java 17 en GitHub Actions y, en cada push a main, ejecuta `./gradlew assembleDebug` y publica `app-debug.apk` como artefacto.
