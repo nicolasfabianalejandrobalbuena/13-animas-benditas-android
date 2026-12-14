@@ -9,11 +9,9 @@
         android:fillColor="#FF0A192F"
         android:pathData="M0,0h108v108H0z" />
     <!-- Resplandor dorado -->
-    <circle
-        android:cx="54"
-        android:cy="54"
-        android:r="34"
-        android:fillColor="#80FFD700" />
+    <path
+        android:fillColor="#80FFD700"
+        android:pathData="M54,20c-18.75,0 -34,15.25 -34,34c0,18.75 15.25,34 34,34c18.75,0 34,-15.25 34,-34c0,-18.75 -15.25,-34 -34,-34z" />
     <!-- Vela blanca -->
     <path
         android:fillColor="#FFFFFFFF"
