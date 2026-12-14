@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="prayer_text" type="id"/>
+    <item name="font_decrease_btn" type="id"/>
+    <item name="font_increase_btn" type="id"/>
+    <item name="font_size_label" type="id"/>
+    <item name="btn_play_pause" type="id"/>
+    <item name="btn_stop" type="id"/>
+    <item name="audio_progress" type="id"/>
+    <item name="audio_current_time" type="id"/>
+    <item name="audio_total_time" type="id"/>
+    <item name="days_progress_text" type="id"/>
+    <item name="btn_reset_days" type="id"/>
+    <item name="switch_keep_screen_on" type="id"/>
+    <item name="switch_daily_reminder" type="id"/>
+    <item name="time_picker" type="id"/>
+    <item name="btn_share" type="id"/>
+    <item name="days_grid" type="id"/>
+</resources>

@@ -1,0 +1,34 @@
+PROYECTO: 13 Ánimas Benditas - App Android Nativa (Kotlin)
+REPOSITORIO: nicolasfabianalejandrobalbuena/13-animas-benditas-android
+RUTA LOCAL: C:\Users\nicol\Desktop\13AnimasBenditas
+
+DESCRIPCIÓN:
+Aplicación Android completa y lista para compilar que muestra la oración a las 13 Ánimas Benditas,
+incluye reproductor de audio offline (MP3 local con fallback a TextToSpeech en español),
+registro persistente de los 13 días de rezo, notificaciones diarias, mantener pantalla encendida,
+compartir oración, ícono adaptativo llamativo y flujo de CI/CD con GitHub Actions.
+
+CARACTERÍSTICAS PRINCIPALES:
+- Lenguaje: Kotlin
+- UI: XML Views + ViewBinding (estables, sin Compose)
+- minSdk: 24 | targetSdk: 35 | compileSdk: 35
+- Java 17 compatible
+- 100% offline, sin dependencias externas pesadas
+- Audio: MediaPlayer (res/raw/oracion_13_animas.mp3) con fallback TTS español
+- Persistencia: SharedPreferences con commit() para los 13 días
+- Notificaciones: AlarmManager + BroadcastReceiver (offline)
+- Permiso POST_NOTIFICATIONS para Android 13+
+- Pantalla encendida: FLAG_KEEP_SCREEN_ON
+- Compartir oración vía Intent ACTION_SEND
+- Ícono adaptativo vectorial (vela blanca, fondo azul noche/bordeo, resplandor dorado)
+- GitHub Actions: build Debug APK en push a main, sube APK como artifact
+
+ARCHIVOS CLAVE:
+- app/src/main/res/raw/oracion_13_animas.mp3  (debe ser agregado por el usuario; si falta, se usa TTS)
+- app/src/main/java/com/treceanimasbenditas/app/MainActivity.kt
+- app/src/main/java/com/treceanimasbenditas/app/PrayerPlayer.kt
+- app/src/main/java/com/treceanimasbenditas/app/PrayerRepository.kt
+- app/src/main/java/com/treceanimasbenditas/app/NotificationHelper.kt
+- app/src/main/java/com/treceanimasbenditas/app/ReminderReceiver.kt
+- app/src/main/java/com/treceanimasbenditas/app/BootReceiver.kt
+- .github/workflows/build.yml (CI/CD)

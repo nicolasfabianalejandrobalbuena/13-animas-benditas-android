@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo cálido y suave -->
+    <color name="background_surface">#FFF7F2F2</color>
+    <color name="background_card">#FFFFFFFF</color>
+    <!-- Texto principal alto contraste -->
+    <color name="text_primary">#FF3E2723</color>
+    <color name="text_secondary">#FF6D4C41</color>
+    <color name="text_hint">#FF9E7C74</color>
+    <!-- Acentos cálidos -->
+    <color name="accent_gold">#FFF9A825</color>
+    <color name="accent_gold_dark">#FFF57F17</color>
+    <color name="accent_primary">#FFBF360C</color>
+    <color name="accent_primary_dark">#FFE65100</color>
+    <!-- Estados -->
+    <color name="color_success">#FF2E7D32</color>
+    <color name="color_warning">#FFF9A825</color>
+    <color name="color_divider">#FFD7CCC8</color>
+    <!-- Fondo nocturno para ícono -->
+    <color name="night_blue">#FF0A192F</color>
+    <color name="deep_burgundy">#FF4A0E2E</color>
+    <color name="candle_white">#FFFFFFFF</color>
+    <color name="flame_gold">#FFFFD700</color>
+</resources>

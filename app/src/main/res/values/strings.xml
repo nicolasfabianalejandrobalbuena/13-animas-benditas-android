@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">13 Ánimas Benditas</string>
+
+    <!-- Oración completa -->
+    <string name="prayer_title">ORACIÓN A LAS 13 ÁNIMAS BENDITAS PARA PETICIONES IMPOSIBLES</string>
+    <string name="prayer_body">
+Oh, mis 13 almas benditas,\nSabidas y entendidas,\nA vosotras vengo a rogar.\nPor el amor de Dios,\nQue atendáis mi petición.\n\nMis 13 Almas Benditas,\nSabidas y entendidas,\nA vosotras os pido,\nPor la sangre que derramó,\nEl Sagrado Cuerpo de Jesús\nQue oigas mis peticiones y ores por mí.\n\nMi Señor Jesucristo,\nProtégeme con tus brazos.\nGuárdame en tu corazón.\nQue me protejan tus ojos.\n\nOh, Dios de bondad,\nVos, que sois mi abogado,\nEn la vida y en la muerte,\nOs ruego que atendáis mi súplica.\nY me libres de mis males.\nY me dé suerte en la vida.\nOcultadme de mis enemigos.\nQue, teniendo ojos, no me vean.\nY que cuando me presenten,\nPierdan las fuerzas.\nY las ganas de causar mal.\n\nMis 13 Almas Benditas,\nSabidas y entendidas,\nOs traigo esta solicitud.\nEsto que resulta imposible para mí.\nPues sé que vosotras podéis lograrla.\nPor el amor de Dios,\nOrad y alcanzad esta gracia para mí:\nSanación total a mi primo Agustín y sus familias, abrir sus caminos y el mío en general con mucha fe.\nY yo decir (Nicolás),\nVuestra fiel devota,\nDivulgaré esta oración.\nPara que recen por nosotras cientos de personas\nY podáis llegar al cielo.\nAsí sea. Así será.
+    </string>
+
+    <!-- Indicaciones del rezo -->
+    <string name="instructions_title">INDICACIONES DEL REZO</string>
+    <string name="instructions_body">
+• Rezar 13 Padrenuestros y 13 Avemarías durante 13 días consecutivos.\n
+• Para ayudar a las ánimas benditas, se puede encender una vela blanca para darles luz.\n
+• Una vez conseguida la petición, se publica una nota de agradecimiento y se propaga la oración a quien más la necesite.
+    </string>
+
+    <!-- Audio -->
+    <string name="audio_title">Reproductor de Oración</string>
+    <string name="btn_play">Reproducir</string>
+    <string name="btn_pause">Pausar</string>
+    <string name="btn_stop">Detener</string>
+    <string name="audio_tts_fallback">Archivo de audio no disponible. Usando lectura de voz (TextToSpeech).</string>
+    <string name="audio_ready">Listo para reproducir</string>
+    <string name="audio_playing">Reproduciendo…</string>
+    <string name="audio_paused">Pausado</string>
+    <string name="audio_stopped">Detenido</string>
+    <string name="audio_error">Error de reproducción</string>
+    <string name="label_time_remaining">Tiempo transcurrido</string>
+
+    <!-- 13 Días -->
+    <string name="days_title">Registro de los 13 Días</string>
+    <string name="days_progress">Días rezados: %1$d / 13</string>
+    <string name="day_label">Día %1$d</string>
+    <string name="btn_reset_days">Reiniciar los 13 días</string>
+    <string name="dialog_reset_title">¿Reiniciar conteo?</string>
+    <string name="dialog_reset_message">¿Estás seguro de reiniciar el conteo de los 13 días? Esta acción no se puede deshacer.</string>
+    <string name="dialog_reset_confirm">Sí, reiniciar</string>
+    <string name="dialog_reset_cancel">Cancelar</string>
+    <string name="days_completed">¡Has completado los 13 días de rezo!</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes de Comodidad</string>
+    <string name="switch_keep_screen_on">Mantener pantalla encendida</string>
+    <string name="switch_daily_reminder">Recordatorio diario</string>
+    <string name="reminder_time_label">Hora del recordatorio</string>
+    <string name="btn_share">Compartir oración</string>
+    <string name="share_subject">Oración a las 13 Ánimas Benditas</string>
+    <string name="share_chooser">Compartir oración mediante</string>
+    <string name="font_size_label">Tamaño de letra</string>
+    <string name="btn_font_decrease">A-</string>
+    <string name="btn_font_increase">A+</string>
+
+    <!-- Notificaciones -->
+    <string name="notification_channel_id">trece_animas_reminder</string>
+    <string name="notification_channel_name">Recordatorio 13 Ánimas Benditas</string>
+    <string name="notification_channel_description">Notifica cada día la hora de rezar la oración</string>
+    <string name="notification_title">Es hora de rezar tu oración a las 13 Ánimas Benditas</string>
+    <string name="notification_body">Dedica unos minutos a la oración y enciende una vela blanca por las ánimas benditas.</string>
+    <string name="permission_rationale">Se necesita permiso para mostrar notificaciones diarias del recordatorio de oración.</string>
+</resources>
